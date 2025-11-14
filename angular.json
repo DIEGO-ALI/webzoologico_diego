@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "webzoologico-miguel": {
+    "webzoologico_ceci3": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -27,11 +27,11 @@
             "styles": [
               "src/styles.css",
               "node_modules/bootstrap/dist/css/bootstrap.min.css",
-              "node_modules/bootstrap-icons/font/bootstrap-icons.css",
-              "node_modules/ngx-toastr/toastr.css"
+              "node_modules/ngx-toastr/toastr.css",
+              "node_modules/bootstrap-icons/font/bootstrap-icons.css"
             ],
             "scripts": [
-            "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
             ]
           },
           "configurations": {
@@ -62,10 +62,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "webzoologico-miguel:build:production"
+              "buildTarget": "webzoologico_ceci3:build:production"
             },
             "development": {
-              "buildTarget": "webzoologico-miguel:build:development"
+              "buildTarget": "webzoologico_ceci3:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -90,9 +90,11 @@
             "styles": [
               "src/styles.css",
               "node_modules/bootstrap/dist/css/bootstrap.min.css",
-              "node_modules/bootstrap-icons/font/bootstrap-icons.css",
-              "node_modules/ngx-toastr/toastr.css"
-
+              "node_modules/ngx-toastr/toastr.css",
+              "node_modules/bootstrap-icons/font/bootstrap-icons.css"
+            ],
+            "scripts": [
+              "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
             ]
           }
         }
@@ -100,6 +102,6 @@
     }
   },
   "cli": {
-    "analytics": "261d1599-f2de-4a3a-b788-fb7d9e63195b"
+    "analytics": false
   }
 }
